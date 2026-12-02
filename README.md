@@ -22,7 +22,7 @@ console.log("Hey, I'm Erick!")
 
 Building tools that keep East African businesses secure.
 
-Focused on **web vulnerability scanning**, **East African fintech**, and **payment integrations**.
+Focused on ** web vulnerability scanning**, **East African fintech**, and **payment integrations**.
 
 ---
 
