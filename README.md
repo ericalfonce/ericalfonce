@@ -17,15 +17,16 @@
 
 ## About me
 
-I hold an Ordinary Diploma in Cybersecurity and Digital Forensics from Arusha Technical College. My work combines software development, application security, Linux server administration, and hands-on ICT support.
+I build secure, practical software from idea to deployment. I am strongest in full-stack web development, application security, API and database design, Linux server administration, and turning real user needs into reliable products.
 
-Through **IklwaLabs**, I develop and maintain full-stack applications that respond to real local needs. I enjoy taking a project from an early idea to a working system: understanding users, designing the database and API, building the interface, deploying it, and improving it from feedback.
+Through **IklwaLabs**, I work on cybersecurity platforms, business systems, fintech tools, and AI-powered applications for East African users. My current AI work includes integrating large language models into products, building AI text detection and humanization tools, and using AI to improve security analysis, automation, and reporting.
 
-- Building security and business software for East African users
-- Working mainly with Python, Flask, FastAPI, JavaScript, and PostgreSQL
-- Deploying applications on Ubuntu with Nginx and Gunicorn
-- Interested in application security, fintech, payment integrations, and useful AI
-- Open to software development, cybersecurity, and ICT opportunities
+- Full-stack development with Python, Flask, FastAPI, JavaScript, React, and PostgreSQL
+- Web application security, vulnerability scanning, authentication, and access control
+- AI integration, intelligent automation, prompt design, and AI-assisted workflows
+- REST API development, database design, and third-party payment integrations
+- Ubuntu deployment and application hosting with Nginx and Gunicorn
+- Building products that solve practical problems for businesses, schools, and communities
 
 ## Selected work
 
